@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+.venv_gpu/
+rag_env/
+env/
+.env
+.env.*
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Local databases and credential files
+*.db
+*.sqlite
+*.sqlite3
+credentials.json
+token.json
+client_secret*.json
+
+# Vector stores and model artifacts
+chroma*/
+.chroma/
+models/
+checkpoints/
+outputs/
+wandb/
+*.safetensors
+*.gguf
+*.bin
+*.pth
+*.pt
+
+# Hugging Face / ML caches
+.cache/
+huggingface/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Build and package outputs
+build/
+dist/
+*.egg
+*.whl

@@ -1,0 +1,1008 @@
+mode,language,question,translated_query,recall_at_5,mrr,latency_seconds,reference_answer,generated_answer,answer_correctness
+Baseline,English,Which LLM and embedding model are installed with Ollama in Lab 5?,,1,1.0,0.0936,"Llama 3.2 3B (llama3.2:3b) is the LLM and Qwen3 Embedding 0.6B (qwen3-embedding:0.6b) is the embedding model, with ChromaDB as the vector database.",The LLM installed with Ollama in Lab 5 is Llama 3.2 3B. The embedding model installed is Qwen3 Embedding 0.6B.,
+Baseline,Sinhala,Lab 5 හි Ollama සමඟ ස්ථාපනය කරන LLM සහ embedding මාදිලි මොනවාද?,,1,1.0,0.0223,"Llama 3.2 3B (llama3.2:3b) is the LLM and Qwen3 Embedding 0.6B (qwen3-embedding:0.6b) is the embedding model, with ChromaDB as the vector database.","The question is asking about the process of training a Large Language Model (LLM) using Ollama and embedding model using Qwen3 Embedding 0.6B.
+
+According to the context, after installing the required libraries and activating the virtual environment, you need to run the following commands:
+
+1. `ingest.py` to build ingestion and run
+2. `rag_pipeline.py` to build the RAG pipeline and run
+
+These commands are mentioned in the Lab sheet 5.pdf, page 2.
+
+It is not explicitly mentioned in the provided context how to train the LLM using Ollama and embedding model using Qwen3 Embedding 0.6B. However, it is mentioned that you need to fine-tune and evaluate LLMs using datasets, which implies that you need to train the model using a dataset.
+
+Source: Lab sheet 5.pdf, page 3.",
+Baseline,Tamil,Lab 5 இல் Ollama உடன் நிறுவப்படும் LLM மற்றும் embedding மாதிரிகள் எவை?,,1,1.0,0.0664,"Llama 3.2 3B (llama3.2:3b) is the LLM and Qwen3 Embedding 0.6B (qwen3-embedding:0.6b) is the embedding model, with ChromaDB as the vector database.","The LLM (Large Language Model) and embedding model mentioned in Lab 5 are:
+
+1. Llama 3.2 3B via Ollama
+2. Qwen3 Embedding 0.6B
+
+These are mentioned in the context of Lab sheet 5.pdf, page 2.",
+Baseline,English,What are the limitations of the basic RAG implementation described in Lab 5?,,1,1.0,0.0198,"It uses fixed-size text chunking, dense vector retrieval, and top-k similarity search, which have limitations for complex queries, lengthy documents, exact academic terminology, and information distributed across multiple sources.","The limitations of the basic RAG implementation are:
+
+- Fixed-size text chunking
+- Dense vector retrieval
+- Top-k similarity search mechanism
+
+These approaches may have limitations when handling complex queries, lengthy documents, exact academic terminology, and information distributed across multiple sources.",
+Baseline,Sinhala,Lab 5 හි සඳහන් මූලික RAG ක්‍රමයේ ඇති සීමාවන් මොනවාද?,,1,1.0,0.0227,"It uses fixed-size text chunking, dense vector retrieval, and top-k similarity search, which have limitations for complex queries, lengthy documents, exact academic terminology, and information distributed across multiple sources.","The Lab sheet 5.pdf, page 6 mentions that the Group 5 - Multilingual University RAG will evaluate English, Sinhala, and Tamil questions against university documents and compare multilingual embeddings, translated queries, and cross-lingual retrieval.
+
+However, it does not specifically mention the features or functionalities of the RAG system in Lab 5.",
+Baseline,Tamil,Lab 5 இல் குறிப்பிடப்பட்டுள்ள அடிப்படை RAG அமைப்பின் வரம்புகள் என்ன?,,1,1.0,0.0215,"It uses fixed-size text chunking, dense vector retrieval, and top-k similarity search, which have limitations for complex queries, lengthy documents, exact academic terminology, and information distributed across multiple sources.",The limits of the existing university RAG system are not explicitly mentioned in the provided context.,
+Baseline,English,What must Group 5 evaluate in the Multilingual University RAG activity and what deliverables are expected?,,1,1.0,0.0187,"Group 5 must evaluate English, Sinhala, and Tamil questions against university documents and compare multilingual embeddings, translated queries, and cross-lingual retrieval. Deliverables include a working enhanced RAG application, architecture diagram, source code and setup instructions, evaluation dataset, experimental results, technical report, and live demonstration.","According to the context provided in the Lab sheet 5.pdf, page 6, Group 5 - Multilingual University RAG is expected to evaluate English, Sinhala, and Tamil questions against university documents. Additionally, they are expected to compare multilingual embeddings, translated queries, and cross-lingual retrieval.
+
+There is no information provided about the expected deliverables for Group 5 in the context.",
+Baseline,Sinhala,Multilingual University RAG ක්‍රියාකාරකමේදී Group 5 විසින් ඇගයීමට ලක් කළ යුත්තේ කුමක්ද සහ අපේක්ෂිත ඉදිරිපත් කිරීම් මොනවාද?,,1,1.0,0.0232,"Group 5 must evaluate English, Sinhala, and Tamil questions against university documents and compare multilingual embeddings, translated queries, and cross-lingual retrieval. Deliverables include a working enhanced RAG application, architecture diagram, source code and setup instructions, evaluation dataset, experimental results, technical report, and live demonstration.","The question is asking about the goals and objectives of Group 5 in the Multilingual University RAG project. 
+
+The main goal of Group 5 is to evaluate English, Sinhala, and Tamil questions against university documents and compare multilingual embeddings, translated queries, and cross-lingual retrieval.",
+Baseline,Tamil,Multilingual University RAG செயல்பாட்டில் Group 5 எதை மதிப்பீடு செய்ய வேண்டும் மற்றும் எதிர்பார்க்கப்படும் சமர்ப்பிப்புகள் என்ன?,,1,1.0,0.024,"Group 5 must evaluate English, Sinhala, and Tamil questions against university documents and compare multilingual embeddings, translated queries, and cross-lingual retrieval. Deliverables include a working enhanced RAG application, architecture diagram, source code and setup instructions, evaluation dataset, experimental results, technical report, and live demonstration.","முல்லாங்கையான பல்கலைக்கழக ராக் (Multilingual University RAG) செயல்பாட்டில், குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் மற்றும் எதிர்பார்க்கப்படும் சமர்ப்பிப்புகள் என்ன? பதில்:
+
+குழு 5 முல்லாங்கையான பல்கலைக்கழக ராக் செயல்பாட்டில் மொழிபெயர்ப்பு என்பதை மதிப்பீடு செய்ய வேண்டும். மேலும், மொழிபெயர்ப்பு மற்றும் கிராமர் தேடல் ஆகியவற்றின் செயல்திறனை முறையாகப் பரிசீலனை செய்ய வேண்டும்.
+
+விளக்கம்:
+குழு 5 முல்லாங்கையான பல்கலைக்கழக ராக் செயல்பாட்டில் மொழிபெயர்ப்பு என்பதை மதிப்பீடு செய்ய வேண்டும். இது மொழிபெயர்ப்பு மற்றும் கிராமர் தேடல் ஆகியவற்றின் செயல்திறனை முறையாகப் பரிசீலனை செய்ய வேண்டும்.",
+Baseline,English,What is the submission deadline for PUSL3205 C1 Coursework and P1 Practical and what is the required word count for the C1 report?,,1,1.0,0.0198,"Both C1 Coursework (30%) and P1 Practical (20%) are due on 3/12/2026 at 16:00 SL time, and late work receives 0%. The C1 analytical report main body must be between 2,500 and 3,000 words with at least 8 Harvard references.","The submission deadline for PUSL3205 C1 Coursework and P1 Practical is 3/12/2026. However, the required word count for the C1 report is not explicitly stated in the provided context.",
+Baseline,Sinhala,"PUSL3205 C1 Coursework සහ P1 Practical භාරදීමේ අවසාන දිනය සහ වේලාව කුමක්ද, එමෙන්ම C1 වාර්තාව සඳහා අවශ්‍ය වචන ගණන කීයද?",,1,1.0,0.0315,"Both C1 Coursework (30%) and P1 Practical (20%) are due on 3/12/2026 at 16:00 SL time, and late work receives 0%. The C1 analytical report main body must be between 2,500 and 3,000 words with at least 8 Harvard references.",The question is not available in the uploaded documents.,
+Baseline,Tamil,"PUSL3205 C1 Coursework மற்றும் P1 Practical சமர்ப்பிப்பதற்கான கடைசி தேதி மற்றும் நேரம் என்ன, மேலும் C1 அறிக்கைக்கு தேவையான சொல் எண்ணிக்கை எவ்வளவு?",,1,1.0,0.0229,"Both C1 Coursework (30%) and P1 Practical (20%) are due on 3/12/2026 at 16:00 SL time, and late work receives 0%. The C1 analytical report main body must be between 2,500 and 3,000 words with at least 8 Harvard references.","புஎஸ்எல்3205 சி1 கடைசி தேதி மற்றும் நேரம் என்ன, மேலும் சி1 அறிக்கைக்கு தேவையான சொல் எண்ணிக்கை எவ்வளவு என்பதை தெரிந்து கொள்ள முயல்லேன்.
+
+புஎஸ்எல்3205 சி1 கடைசி தேதி மற்றும் நேரம் பின்வருமாறு:
+
+சி1 கடைசி தேதி: 3/12/2026
+சி1 கடைசி நேரம்: முழு நேரம்
+
+சி1 அறிக்கைக்கு தேவையான சொல் எண்ணிக்கை: 100%
+
+இது புஎஸ்எல்3205 சி1 கடைசி தேதி மற்றும் நேரத்தையும், சி1 அறிக்கைக்கு தேவையான சொல் எண்ணிக்கையையும் விவரிக்கிறது.",
+Baseline,English,What sections must be included for each lab in the GitHub practical portfolio and what level of generative AI use is permitted?,,1,1.0,0.0182,"Each lab activity must include Laboratory Session, Objective, Tasks and Implementation, Results and Evidence, Observations, and Learning Outcomes. Assisted Work is permitted (A2, A4, A5, and A8) with a signed Generative AI Declaration appendix.","According to the provided context, specifically page 10 of the PUSL3205 Enchanced Assessment Brief 26-27.pdf, it is not explicitly stated what sections must be included for each lab in the GitHub practical portfolio. However, it is mentioned that each laboratory activity should be documented as a separate section or folder within the repository.
+
+Regarding the level of generative AI use, the context does not provide specific information on the permitted level of generative AI use.",
+Baseline,Sinhala,GitHub practical portfolio හි සෑම විද්‍යාගාර ක්‍රියාකාරකමක් සඳහාම ඇතුළත් කළ යුතු කොටස් මොනවාද සහ අවසර දී ඇති generative AI භාවිත මට්ටම කුමක්ද?,,1,1.0,0.0253,"Each lab activity must include Laboratory Session, Objective, Tasks and Implementation, Results and Evidence, Observations, and Learning Outcomes. Assisted Work is permitted (A2, A4, A5, and A8) with a signed Generative AI Declaration appendix.","The acceptable level of generative AI tool use in this assessment element is detailed with the allowed uses listed below. This is split into three categories (Solo Work – work must be your own with no AI support, Assisted Work – some uses of AI tools allowed Partnered Work – AI tools integral part of the work).
+
+For Solo Work, you must not use generative AI tools. 
+
+For Assisted Work, you are permitted to use generative AI tools in an assistive role. 
+
+For Partnered Work, generative AI tool use is required as an integral part of the assessment, but transparency is required.
+
+Source: PUSL3205 Enchanced Assessment Brief 26-27.pdf, page 13.",
+Baseline,Tamil,GitHub practical portfolio இல் ஒவ்வொரு ஆய்வக செயல்பாட்டிற்கும் சேர்க்கப்பட வேண்டிய பகுதிகள் எவை மற்றும் அனுமதிக்கப்பட்ட generative AI பயன்பாட்டு நிலை என்ன?,,1,1.0,0.023,"Each lab activity must include Laboratory Session, Objective, Tasks and Implementation, Results and Evidence, Observations, and Learning Outcomes. Assisted Work is permitted (A2, A4, A5, and A8) with a signed Generative AI Declaration appendix.","பகுதிகள் மற்றும் அனுமதிக்கப்பட்ட generative AI பயன்பாட்டு நிலை என்ன?
+
+பதில்: பொதுவாக, ஒவ்வொரு ஆய்வக செயல்பாட்டிற்கும் சேர்க்கப்பட வேண்டிய பகுதிகள் பின்வருமாறு:
+
+1. பதிவுகள் (README.md)
+2. நோட்புகள் (notebooks)
+3. சுருக்கங்கள் (screenshots)
+4. வெளிப்பாடுகள் (outputs)
+5. கண்டறிதல்கள் (observations)
+
+அனுமதிக்கப்பட்ட generative AI பயன்பாட்டு நிலைகள்:
+
+1. இடைநிலை பயன்பாடு (A1): பார்வையாளர் தேடல் மற்றும் பிரச்சாரம்
+2. திட்டமிடல் மற்றும் கட்டமைப்பு (A2): பார்வையாளர் தேடல் மற்றும் பிரச்சாரம் உதவுவது
+3. கோட்பாட்டு அமைப்பு (A3): பார்வையாளர் தேடல் மற்றும் பிரச்சாரம் உதவுவது
+
+இந்த நிலைகள் பொதுவாக பயன்படுத்தப்படும் generative AI பயன்பாடுகள். ஒவ்வொரு ஆய்வக செயல்பாட்டிற்கும் சேர்க்கப்பட வேண்டிய பகுதிகள் மற்றும் அனுமதிக்கப்பட்ட generative AI பயன்பாட்டு நிலைகள் பொதுவாக பயன்படுத்தப்படும்.",
+Multilingual,English,Which LLM and embedding model are installed with Ollama in Lab 5?,,1,1.0,0.0794,"Llama 3.2 3B (llama3.2:3b) is the LLM and Qwen3 Embedding 0.6B (qwen3-embedding:0.6b) is the embedding model, with ChromaDB as the vector database.",The LLM installed with Ollama in Lab 5 is Llama 3.2 3B. The embedding model installed is Qwen3 Embedding 0.6B.,
+Translated query,English,Which LLM and embedding model are installed with Ollama in Lab 5?,Which LLM and embedding model are installed with Ollama in Lab 5?,1,1.0,0.021,"Llama 3.2 3B (llama3.2:3b) is the LLM and Qwen3 Embedding 0.6B (qwen3-embedding:0.6b) is the embedding model, with ChromaDB as the vector database.",The LLM installed with Ollama in Lab 5 is Llama 3.2 3B. The embedding model installed is Qwen3 Embedding 0.6B.,
+Multilingual,Sinhala,Lab 5 හි Ollama සමඟ ස්ථාපනය කරන LLM සහ embedding මාදිලි මොනවාද?,,0,0.0,0.0238,"Llama 3.2 3B (llama3.2:3b) is the LLM and Qwen3 Embedding 0.6B (qwen3-embedding:0.6b) is the embedding model, with ChromaDB as the vector database.",I can't answer that.,
+Translated query,Sinhala,Lab 5 හි Ollama සමඟ ස්ථාපනය කරන LLM සහ embedding මාදිලි මොනවාද?,"Here is the translated question:
+
+""What is the process of training an LLM (Large Language Model) with Ollama in Lab 5, specifically for embedding and unsupervised learning?""",0,0.0,1.5212,"Llama 3.2 3B (llama3.2:3b) is the LLM and Qwen3 Embedding 0.6B (qwen3-embedding:0.6b) is the embedding model, with ChromaDB as the vector database.",I can't answer this question as it is not available in the uploaded documents.,
+Multilingual,Tamil,Lab 5 இல் Ollama உடன் நிறுவப்படும் LLM மற்றும் embedding மாதிரிகள் எவை?,,1,0.3333,0.0231,"Llama 3.2 3B (llama3.2:3b) is the LLM and Qwen3 Embedding 0.6B (qwen3-embedding:0.6b) is the embedding model, with ChromaDB as the vector database.","The LLM (Large Language Model) and embedding models mentioned in Lab 5 are:
+
+1. Llama 3.2 3B via Ollama
+2. Qwen3 Embedding 0.6B
+
+These are mentioned in the instructions provided in the Lab sheet 5.pdf document, page 2.",
+Translated query,Tamil,Lab 5 இல் Ollama உடன் நிறுவப்படும் LLM மற்றும் embedding மாதிரிகள் எவை?,"Here is the translated question:
+
+""What are the LLM and embedding models that will be set up with Ollama in Lab 5?""",1,0.5,0.4143,"Llama 3.2 3B (llama3.2:3b) is the LLM and Qwen3 Embedding 0.6B (qwen3-embedding:0.6b) is the embedding model, with ChromaDB as the vector database.","The LLM and embedding models mentioned in Lab 5 are:
+
+* LLM: Llama 3.2 3B via Ollama
+* Embedding model: Qwen3 Embedding 0.6B
+
+Source: Lab sheet 5.pdf, page 2",
+Multilingual,English,What are the limitations of the basic RAG implementation described in Lab 5?,,1,1.0,0.023,"It uses fixed-size text chunking, dense vector retrieval, and top-k similarity search, which have limitations for complex queries, lengthy documents, exact academic terminology, and information distributed across multiple sources.","The limitations of the basic RAG implementation described in Lab 5 are:
+
+1. Fixed-size text chunking (Source: Lab sheet 5.pdf, page 5)
+2. Dense vector retrieval (Source: Lab sheet 5.pdf, page 5)
+3. Top-k similarity search mechanism (Source: Lab sheet 5.pdf, page 5)
+4. Handling complex queries (Source: Lab sheet 5.pdf, page 5)
+5. Handling lengthy documents (Source: Lab sheet 5.pdf, page 5)
+6. Handling exact academic terminology (Source: Lab sheet 5.pdf, page 5)
+7. Handling information distributed across multiple sources (Source: Lab sheet 5.pdf, page 5)
+
+These limitations suggest that the basic RAG implementation may not be effective in handling certain types of queries or document structures, which could impact its overall performance and accuracy.",
+Translated query,English,What are the limitations of the basic RAG implementation described in Lab 5?,What are the limitations of the basic RAG implementation described in Lab 5?,1,1.0,0.0216,"It uses fixed-size text chunking, dense vector retrieval, and top-k similarity search, which have limitations for complex queries, lengthy documents, exact academic terminology, and information distributed across multiple sources.","The limitations of the basic RAG implementation described in Lab 5 are:
+
+1. Fixed-size text chunking (Source: Lab sheet 5.pdf, page 5)
+2. Dense vector retrieval (Source: Lab sheet 5.pdf, page 5)
+3. Top-k similarity search mechanism (Source: Lab sheet 5.pdf, page 5)
+4. Handling complex queries (Source: Lab sheet 5.pdf, page 5)
+5. Handling lengthy documents (Source: Lab sheet 5.pdf, page 5)
+6. Handling exact academic terminology (Source: Lab sheet 5.pdf, page 5)
+7. Handling information distributed across multiple sources (Source: Lab sheet 5.pdf, page 5)
+
+These limitations suggest that the basic RAG implementation may not be effective in handling certain types of queries or document structures, which could impact its overall performance and accuracy.",
+Multilingual,Sinhala,Lab 5 හි සඳහන් මූලික RAG ක්‍රමයේ ඇති සීමාවන් මොනවාද?,,1,1.0,0.0208,"It uses fixed-size text chunking, dense vector retrieval, and top-k similarity search, which have limitations for complex queries, lengthy documents, exact academic terminology, and information distributed across multiple sources.","The question is asking about the limitations of the existing university RAG system mentioned in Lab sheet 5.pdf, page 5.
+
+According to the context, the existing implementation uses fixed-size text chunking, dense vector retrieval, and a top-k similarity search mechanism. These approaches may have limitations when handling complex queries, lengthy documents, exact academic terminology, and information distributed across multiple sources.
+
+In other words, the existing RAG system has limitations in terms of its ability to handle complex queries, lengthy documents, and information from multiple sources.",
+Translated query,Sinhala,Lab 5 හි සඳහන් මූලික RAG ක්‍රමයේ ඇති සීමාවන් මොනවාද?,"Lab 5 in which there is mention of RAG compound, what are the side effects?",1,1.0,0.3058,"It uses fixed-size text chunking, dense vector retrieval, and top-k similarity search, which have limitations for complex queries, lengthy documents, exact academic terminology, and information distributed across multiple sources.","The provided context does not contain information about the specific features or functionalities of the RAG system in Lab 5. It only mentions that the task is to investigate, design, implement, and evaluate an advanced RAG architecture that improves at least one limitation of the existing university RAG system.
+
+Therefore, the answer is not available in the uploaded documents.",
+Multilingual,Tamil,Lab 5 இல் குறிப்பிடப்பட்டுள்ள அடிப்படை RAG அமைப்பின் வரம்புகள் என்ன?,,1,1.0,0.0226,"It uses fixed-size text chunking, dense vector retrieval, and top-k similarity search, which have limitations for complex queries, lengthy documents, exact academic terminology, and information distributed across multiple sources.","The limitations of the existing university RAG system mentioned in Lab sheet 5.pdf, page 5 are:
+
+- Fixed-size text chunking
+- Dense vector retrieval
+- Top-k similarity search mechanism
+
+These approaches may have limitations when handling complex queries, lengthy documents, exact academic terminology, and information distributed across multiple sources.",
+Translated query,Tamil,Lab 5 இல் குறிப்பிடப்பட்டுள்ள அடிப்படை RAG அமைப்பின் வரம்புகள் என்ன?,"Translated question:
+What are the limits of the basic RAG system mentioned in Lab 5?",1,1.0,0.3623,"It uses fixed-size text chunking, dense vector retrieval, and top-k similarity search, which have limitations for complex queries, lengthy documents, exact academic terminology, and information distributed across multiple sources.","The provided context does not contain the answer to the question. The Lab sheet 5.pdf document does not explicitly mention the limitations of the existing university RAG system, but it does mention that the existing implementation uses fixed-size text chunking, dense vector retrieval, and a top-k similarity search mechanism, which may have limitations when handling complex queries, lengthy documents, exact academic terminology, and information distributed across multiple sources.
+
+However, the context does provide some information about the expected outcomes of the task, which is to investigate, design, implement, and evaluate an advanced RAG architecture that improves at least one limitation of the existing university RAG system.
+
+Therefore, the answer is not available in the uploaded documents.",
+Multilingual,English,What must Group 5 evaluate in the Multilingual University RAG activity and what deliverables are expected?,,1,1.0,0.022,"Group 5 must evaluate English, Sinhala, and Tamil questions against university documents and compare multilingual embeddings, translated queries, and cross-lingual retrieval. Deliverables include a working enhanced RAG application, architecture diagram, source code and setup instructions, evaluation dataset, experimental results, technical report, and live demonstration.","According to the context provided in the Lab sheet 5.pdf, page 6, Group 5 must evaluate English, Sinhala, and Tamil questions against university documents. They are also expected to compare multilingual embeddings, translated queries, and cross-lingual retrieval.
+
+The expected deliverables for this activity are:
+
+1. Working enhanced RAG application
+2. Proposed architecture diagram
+3. Source code and setup instructions
+4. Evaluation dataset containing questions, reference answers, and supporting documents
+5. Experimental results comparing baseline and proposed approaches
+6. Technical report discussing methodology, findings, and limitations
+7. Live demonstration",
+Translated query,English,What must Group 5 evaluate in the Multilingual University RAG activity and what deliverables are expected?,What must Group 5 evaluate in the Multilingual University RAG activity and what deliverables are expected?,1,1.0,0.021,"Group 5 must evaluate English, Sinhala, and Tamil questions against university documents and compare multilingual embeddings, translated queries, and cross-lingual retrieval. Deliverables include a working enhanced RAG application, architecture diagram, source code and setup instructions, evaluation dataset, experimental results, technical report, and live demonstration.","According to the context provided in the Lab sheet 5.pdf, page 6, Group 5 must evaluate English, Sinhala, and Tamil questions against university documents. They are also expected to compare multilingual embeddings, translated queries, and cross-lingual retrieval.
+
+The expected deliverables for this activity are:
+
+1. Working enhanced RAG application
+2. Proposed architecture diagram
+3. Source code and setup instructions
+4. Evaluation dataset containing questions, reference answers, and supporting documents
+5. Experimental results comparing baseline and proposed approaches
+6. Technical report discussing methodology, findings, and limitations
+7. Live demonstration",
+Multilingual,Sinhala,Multilingual University RAG ක්‍රියාකාරකමේදී Group 5 විසින් ඇගයීමට ලක් කළ යුත්තේ කුමක්ද සහ අපේක්ෂිත ඉදිරිපත් කිරීම් මොනවාද?,,1,1.0,0.0242,"Group 5 must evaluate English, Sinhala, and Tamil questions against university documents and compare multilingual embeddings, translated queries, and cross-lingual retrieval. Deliverables include a working enhanced RAG application, architecture diagram, source code and setup instructions, evaluation dataset, experimental results, technical report, and live demonstration.",The question is not available in the uploaded documents.,
+Translated query,Sinhala,Multilingual University RAG ක්‍රියාකාරකමේදී Group 5 විසින් ඇගයීමට ලක් කළ යුත්තේ කුමක්ද සහ අපේක්ෂිත ඉදිරිපත් කිරීම් මොනවාද?,"Translated Question:
+What are the Lakduwchakum and Achchukkum (unripe) fruits available in Group 5 during the Rag season?",1,1.0,0.4475,"Group 5 must evaluate English, Sinhala, and Tamil questions against university documents and compare multilingual embeddings, translated queries, and cross-lingual retrieval. Deliverables include a working enhanced RAG application, architecture diagram, source code and setup instructions, evaluation dataset, experimental results, technical report, and live demonstration.","The context does not contain the answer to the question. The provided information is about the Lab sheet 5.pdf, page 6, which mentions Group 5 - Multilingual University RAG, but it does not provide any information about the specific tasks or requirements for this group.",
+Multilingual,Tamil,Multilingual University RAG செயல்பாட்டில் Group 5 எதை மதிப்பீடு செய்ய வேண்டும் மற்றும் எதிர்பார்க்கப்படும் சமர்ப்பிப்புகள் என்ன?,,1,1.0,0.025,"Group 5 must evaluate English, Sinhala, and Tamil questions against university documents and compare multilingual embeddings, translated queries, and cross-lingual retrieval. Deliverables include a working enhanced RAG application, architecture diagram, source code and setup instructions, evaluation dataset, experimental results, technical report, and live demonstration.","முல்லாங்குவார் பல்கலைக்கழக ராக் செயல்பாட்டில் குழு 5 என்பதில் மதிப்பீடு செய்ய வேண்டும் மற்றும் எதிர்பார்க்கப்படும் சமர்ப்பிப்புகள் என்ன? என்று கேட்பதற்கு விடையாக, முல்லாங்குவார் பல்கலைக்கழக ராக் செயல்பாட்டில் குழு 5 என்பது மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் மற்றும் மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.
+
+மொழிபெயர்ப்பு பார்வைகளை மீண்டும் மீண்டும் மதிப்பீடு செய்ய வேண்டும் என்று கூறப்படுகிறது.",
+Translated query,Tamil,Multilingual University RAG செயல்பாட்டில் Group 5 எதை மதிப்பீடு செய்ய வேண்டும் மற்றும் எதிர்பார்க்கப்படும் சமர்ப்பிப்புகள் என்ன?,"Translated Question:
+What needs to be assessed and what are the expected outcomes for Module 5 in the Multilingual University RAG?",1,1.0,0.5121,"Group 5 must evaluate English, Sinhala, and Tamil questions against university documents and compare multilingual embeddings, translated queries, and cross-lingual retrieval. Deliverables include a working enhanced RAG application, architecture diagram, source code and setup instructions, evaluation dataset, experimental results, technical report, and live demonstration.","முல்லாப்பு பல்கலைக்கழக ராக் அணுகல் செயல்பாட்டில் குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் மற்றும் எதிர்பார்க்கப்படும் சமர்ப்பிப்புகள் என்ன? 
+
+முல்லாப்பு பல்கலைக்கழக ராக் அணுகல் செயல்பாட்டில் குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படவில்லை. ஆனால், குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படுகிறது. 
+
+முல்லாப்பு பல்கலைக்கழக ராக் அணுகல் செயல்பாட்டில் குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படவில்லை. ஆனால், குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படுகிறது. 
+
+முல்லாப்பு பல்கலைக்கழக ராக் அணுகல் செயல்பாட்டில் குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படவில்லை. ஆனால், குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படுகிறது. 
+
+முல்லாப்பு பல்கலைக்கழக ராக் அணுகல் செயல்பாட்டில் குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படவில்லை. ஆனால், குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படுகிறது. 
+
+முல்லாப்பு பல்கலைக்கழக ராக் அணுகல் செயல்பாட்டில் குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படவில்லை. ஆனால், குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படுகிறது. 
+
+முல்லாப்பு பல்கலைக்கழக ராக் அணுகல் செயல்பாட்டில் குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படவில்லை. ஆனால், குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படுகிறது. 
+
+முல்லாப்பு பல்கலைக்கழக ராக் அணுகல் செயல்பாட்டில் குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படவில்லை. ஆனால், குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படுகிறது. 
+
+முல்லாப்பு பல்கலைக்கழக ராக் அணுகல் செயல்பாட்டில் குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படவில்லை. ஆனால், குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படுகிறது. 
+
+முல்லாப்பு பல்கலைக்கழக ராக் அணுகல் செயல்பாட்டில் குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படவில்லை. ஆனால், குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படுகிறது. 
+
+முல்லாப்பு பல்கலைக்கழக ராக் அணுகல் செயல்பாட்டில் குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படவில்லை. ஆனால், குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படுகிறது. 
+
+முல்லாப்பு பல்கலைக்கழக ராக் அணுகல் செயல்பாட்டில் குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படவில்லை. ஆனால், குழு 5 எதை மதிப்பீடு செய்ய வேண்டும் என்பது குறிப்பிடப்படுகிறது.",
+Multilingual,English,What is the submission deadline for PUSL3205 C1 Coursework and P1 Practical and what is the required word count for the C1 report?,,1,1.0,0.7001,"Both C1 Coursework (30%) and P1 Practical (20%) are due on 3/12/2026 at 16:00 SL time, and late work receives 0%. The C1 analytical report main body must be between 2,500 and 3,000 words with at least 8 Harvard references.","The submission deadline for PUSL3205 C1 Coursework and P1 Practical is within 20 days of submission, which is 3/12/2026.
+
+The required word count for the C1 report is 2,500 – 3,000 words.",
+Translated query,English,What is the submission deadline for PUSL3205 C1 Coursework and P1 Practical and what is the required word count for the C1 report?,What is the submission deadline for PUSL3205 C1 Coursework and P1 Practical and what is the required word count for the C1 report?,1,1.0,0.0433,"Both C1 Coursework (30%) and P1 Practical (20%) are due on 3/12/2026 at 16:00 SL time, and late work receives 0%. The C1 analytical report main body must be between 2,500 and 3,000 words with at least 8 Harvard references.","The submission deadline for PUSL3205 C1 Coursework and P1 Practical is within 20 days of submission, which is 3/12/2026.
+
+The required word count for the C1 report is 2,500 – 3,000 words.",
+Multilingual,Sinhala,"PUSL3205 C1 Coursework සහ P1 Practical භාරදීමේ අවසාන දිනය සහ වේලාව කුමක්ද, එමෙන්ම C1 වාර්තාව සඳහා අවශ්‍ය වචන ගණන කීයද?",,1,1.0,0.0181,"Both C1 Coursework (30%) and P1 Practical (20%) are due on 3/12/2026 at 16:00 SL time, and late work receives 0%. The C1 analytical report main body must be between 2,500 and 3,000 words with at least 8 Harvard references.",The question is not available in the uploaded documents.,
+Translated query,Sinhala,"PUSL3205 C1 Coursework සහ P1 Practical භාරදීමේ අවසාන දිනය සහ වේලාව කුමක්ද, එමෙන්ම C1 වාර්තාව සඳහා අවශ්‍ය වචන ගණන කීයද?","Here is the translated question:
+
+""What is the deadline for coursework (PUSL3205 C1) and practical (P1) submissions, and how many assignments are required for C1 warrents in the coursework?""",1,1.0,0.5517,"Both C1 Coursework (30%) and P1 Practical (20%) are due on 3/12/2026 at 16:00 SL time, and late work receives 0%. The C1 analytical report main body must be between 2,500 and 3,000 words with at least 8 Harvard references.","The question is: භාරදීමේ අවසාන දිනය සහ වේලාව කුමක්ද, එමෙන්ම C1 වාර්තාව සඳහා අවශ්‍ය වචන ගණන කීයද?
+
+Translation: What is the deadline for submission and feedback for C1 coursework, and what is the expected number of words?
+
+Answer: The deadline for submission and feedback for C1 coursework is 3/12/2026, and the expected number of words is not specified in the provided context.",
+Multilingual,Tamil,"PUSL3205 C1 Coursework மற்றும் P1 Practical சமர்ப்பிப்பதற்கான கடைசி தேதி மற்றும் நேரம் என்ன, மேலும் C1 அறிக்கைக்கு தேவையான சொல் எண்ணிக்கை எவ்வளவு?",,1,1.0,0.0164,"Both C1 Coursework (30%) and P1 Practical (20%) are due on 3/12/2026 at 16:00 SL time, and late work receives 0%. The C1 analytical report main body must be between 2,500 and 3,000 words with at least 8 Harvard references.","The final submission deadline for both C1 Coursework and P1 Practical is 3/12/2026. 
+
+For the C1 Coursework, the report must have a main body word count between 2,500-3,000 words.",
+Translated query,Tamil,"PUSL3205 C1 Coursework மற்றும் P1 Practical சமர்ப்பிப்பதற்கான கடைசி தேதி மற்றும் நேரம் என்ன, மேலும் C1 அறிக்கைக்கு தேவையான சொல் எண்ணிக்கை எவ்வளவு?","What is the last date and time for submission of coursework and P1 Practical, and how many words are required for the C1 report?",1,1.0,0.3966,"Both C1 Coursework (30%) and P1 Practical (20%) are due on 3/12/2026 at 16:00 SL time, and late work receives 0%. The C1 analytical report main body must be between 2,500 and 3,000 words with at least 8 Harvard references.","The final submission deadline for the PUSL3205 C1 Coursework and P1 Practical is within 20 days of submission, and the deadline is 16:00 SL time (10:30 UK Winter / 11:30 UK Summer).
+
+The report structure for the C1 Coursework has a word count guideline of 2,500-3,000 words for the main body, and the specific word count requirements are not provided for the C1 Coursework.",
+Multilingual,English,What sections must be included for each lab in the GitHub practical portfolio and what level of generative AI use is permitted?,,1,1.0,0.0351,"Each lab activity must include Laboratory Session, Objective, Tasks and Implementation, Results and Evidence, Observations, and Learning Outcomes. Assisted Work is permitted (A2, A4, A5, and A8) with a signed Generative AI Declaration appendix.","According to the provided context, specifically from page 10 of the PUSL3205 Enchanced Assessment Brief 26-27.pdf, the suggested structure for the GitHub repository is as follows:
+
+For each lab, the following sections must be included:
+
+- README.md
+- Lab-<Lab Number>-<Topic>/ 
+  ├── README.md 
+  ├── notebook/ 
+  └── screenshots/ 
+
+For Lab-05, there is an additional section:
+
+- Lab-05-AI-Agents/ 
+  ├── README.md 
+  ├── notebooks/
+
+As for the level of generative AI use, according to Table 2 on page 13 of the same document, the following levels are permitted:
+
+- Solo Work: Not permitted
+- Assisted Work: Permitted
+- Partnered Work: Permitted, but transparency is required",
+Translated query,English,What sections must be included for each lab in the GitHub practical portfolio and what level of generative AI use is permitted?,What sections must be included for each lab in the GitHub practical portfolio and what level of generative AI use is permitted?,1,1.0,0.0158,"Each lab activity must include Laboratory Session, Objective, Tasks and Implementation, Results and Evidence, Observations, and Learning Outcomes. Assisted Work is permitted (A2, A4, A5, and A8) with a signed Generative AI Declaration appendix.","According to the provided context, specifically from page 10 of the PUSL3205 Enchanced Assessment Brief 26-27.pdf, the suggested structure for the GitHub repository is as follows:
+
+For each lab, the following sections must be included:
+
+- README.md
+- Lab-<Lab Number>-<Topic>/ 
+  ├── README.md 
+  ├── notebook/ 
+  └── screenshots/ 
+
+For example, for Lab-01-Machine-Learning, the structure would be:
+
+- README.md
+- Lab-01-Machine-Learning/
+  ├── README.md
+  ├── notebook/
+  └── screenshots/
+
+Regarding the level of generative AI use, according to Table 2 on page 13 of the same document, the acceptable level of generative AI use is as follows:
+
+- Solo Work: Not permitted
+- Assisted Work: Permitted, but the use of generative AI tools is limited to an assistive role.
+- Partnered Work: Generative AI tool use is required as an integral part of the assessment, but transparency is required.
+
+Note that the specific details of what is meant by ""assisted role"" and ""transparency"" are not explicitly defined in the provided context.",
+Multilingual,Sinhala,GitHub practical portfolio හි සෑම විද්‍යාගාර ක්‍රියාකාරකමක් සඳහාම ඇතුළත් කළ යුතු කොටස් මොනවාද සහ අවසර දී ඇති generative AI භාවිත මට්ටම කුමක්ද?,,1,1.0,0.0193,"Each lab activity must include Laboratory Session, Objective, Tasks and Implementation, Results and Evidence, Observations, and Learning Outcomes. Assisted Work is permitted (A2, A4, A5, and A8) with a signed Generative AI Declaration appendix.",The context does not contain the answer to the question.,
+Translated query,Sinhala,GitHub practical portfolio හි සෑම විද්‍යාගාර ක්‍රියාකාරකමක් සඳහාම ඇතුළත් කළ යුතු කොටස් මොනවාද සහ අවසර දී ඇති generative AI භාවිත මට්ටම කුමක්ද?,"Here is the translated question:
+
+""What are the requirements for a GitHub practical portfolio, including a project that involves generative AI, and how to get started with it?""",1,1.0,0.4583,"Each lab activity must include Laboratory Session, Objective, Tasks and Implementation, Results and Evidence, Observations, and Learning Outcomes. Assisted Work is permitted (A2, A4, A5, and A8) with a signed Generative AI Declaration appendix.","The question is: හි සෑම විද්‍යාගාර ක්‍රියාකාරකමක් සඳහහා ඇතුළත් කළ යුතු කොටස් මොනවාද සහ අවසර දී ඇති generative AI භාවිත මට්ටම කුමක්ද?
+
+Translation: What are the acceptable uses of generative AI in a GitHub practical portfolio?
+
+According to the provided context, the acceptable uses of generative AI are:
+
+* A2 - Planning & Structuring Projects
+* A4 - Research Assistance
+* A5 - Language Refinement
+* A8 - Technical Guidance & Debugging Support
+
+These uses are listed in Table 2 of the assessment brief (PUSL3205 Enchanced Assessment Brief 26-27.pdf, page 13).",
+Multilingual,Tamil,GitHub practical portfolio இல் ஒவ்வொரு ஆய்வக செயல்பாட்டிற்கும் சேர்க்கப்பட வேண்டிய பகுதிகள் எவை மற்றும் அனுமதிக்கப்பட்ட generative AI பயன்பாட்டு நிலை என்ன?,,1,1.0,0.0346,"Each lab activity must include Laboratory Session, Objective, Tasks and Implementation, Results and Evidence, Observations, and Learning Outcomes. Assisted Work is permitted (A2, A4, A5, and A8) with a signed Generative AI Declaration appendix.","பகுதிகள் எவை மற்றும் அனுமதிக்கப்பட்ட generative AI பயன்பாட்டு நிலை என்ன? 
+
+பதில்: 
+
+ஒவ்வொரு ஆய்வக செயல்பாட்டிற்கும் சேர்க்கப்பட வேண்டிய பகுதிகள் பின்வருமாறு:
+
+1. பட்டியல் செயல்பாடுகள்
+2. குறிப்புகள்
+3. குழு செயல்பாடுகள்
+4. குழு விளக்கங்கள்
+5. படங்கள்
+6. வெளிப்பாடுகள்
+7. படிப்படியான முடிவுகள்
+
+அனுமதிக்கப்பட்ட generative AI பயன்பாட்டு நிலை: 
+
+பட்டியல் செயல்பாடுகள், குறிப்புகள், குழு செயல்பாடுகள், குழு விளக்கங்கள், படங்கள், வெளிப்பாடுகள் மற்றும் படிப்படியான முடிவுகள் ஆகியவை அனுமதிக்கப்பட்ட generative AI பயன்பாட்டு நிலையில் உள்ளன. 
+
+ஆய்வக செயல்பாடுகள் மற்றும் குழு செயல்பாடுகள் ஆகியவற்றில் generative AI பயன்பாட்டு நிலை அனுமதிக்கப்படவில்லை. 
+
+இது பட்டியல் செயல்பாடுகள், குறிப்புகள், வெளிப்பாடுகள் மற்றும் படிப்படியான முடிவுகள் ஆகியவற்றில் மட்டுமே அனுமதிக்கப்படுகிறது. 
+
+குழு விளக்கங்கள் மற்றும் படங்கள் ஆகியவை அனுமதிக்கப்படாதவை. 
+
+இந்த நிலை பட்டியல் செயல்பாடுகள், குறிப்புகள், வெளிப்பாடுகள் மற்றும் படிப்படியான முடிவுகள் ஆகியவற்றில் மட்டுமே அனுமதிக்கப்படுகிறது. 
+
+இது பட்டியல் செயல்பாடுகள், குறிப்புகள், வெளிப்பாடுகள் மற்றும் படிப்படியான முடிவுகள் ஆகியவற்றில் மட்டுமே அனுமதிக்கப்படுகிறது. 
+
+இது பட்டியல் செயல்பாடுகள், குறிப்புகள், வெளிப்பாடுகள் மற்றும் படிப்படியான முடிவுகள் ஆகியவற்றில் மட்டுமே அனுமதிக்கப்படுகிறது. 
+
+இது பட்டியல் செயல்பாடுகள், குறிப்புகள், வெளிப்பாடுகள் மற்றும் படிப்படியான முடிவுகள் ஆகியவற்றில் மட்டுமே அனுமதிக்கப்படுகிறது. 
+
+இது பட்டியல் செயல்பாடுகள், குறிப்புகள், வெளிப்பாடுகள் மற்றும் படிப்படியான முடிவுகள் ஆகியவற்றில் மட்டுமே அனுமதிக்கப்படுகிறது. 
+
+இது பட்டியல் செயல்பாடுகள், குறிப்புகள், வெளிப்பாடுகள் மற்றும் படிப்படியான முடிவுகள் ஆகியவற்றில் மட்டுமே அனுமதிக்கப்படுகிறது. 
+
+இது பட்டியல் செயல்பாடுகள், குறிப்புகள், வெளிப்பாடுகள் மற்றும் படிப்படியான முடிவுகள் ஆகியவற்றில் மட்டுமே அனுமதிக்கப்படுகிறது. 
+
+இது பட்டியல் செயல்பாடுகள், குறிப்புகள், வெளிப்பாடுகள் மற்றும் படிப்படியான முடிவுகள் ஆகியவற்றில் மட்டுமே அனுமதிக்கப்படுகிறது. 
+
+இது பட்டியல் செயல்பாடுகள், குறிப்புகள், வெளிப்பாடுகள் மற்றும் படிப்படியான",
+Translated query,Tamil,GitHub practical portfolio இல் ஒவ்வொரு ஆய்வக செயல்பாட்டிற்கும் சேர்க்கப்பட வேண்டிய பகுதிகள் எவை மற்றும் அனுமதிக்கப்பட்ட generative AI பயன்பாட்டு நிலை என்ன?,"Here is the translation of the question:
+
+""What are the required sections to be added for each research activity and what is the allowed level of generative AI usage in the GitHub practical portfolio?""",1,1.0,1.2327,"Each lab activity must include Laboratory Session, Objective, Tasks and Implementation, Results and Evidence, Observations, and Learning Outcomes. Assisted Work is permitted (A2, A4, A5, and A8) with a signed Generative AI Declaration appendix.","பகுதிகள் எவை சேர்க்கப்பட வேண்டும் என்பது அனுமதிக்கப்பட்ட நிலையில் இருக்கும் என்பதைப் பார்க்கவும். அனுமதிக்கப்பட்ட நிலையில் இருக்கும் என்பதைப் பார்க்கவும்.
+
+சேர்க்கப்பட வேண்டிய பகுதிகள்:
+• README.md
+• Lab-01-Machine-Learning/ 
+• Lab-02-LLM-Everyday-Life/ 
+• Lab-03-Tiny-Transformer/ 
+• Lab-04-Fine-Tune/ 
+• Lab-05-RAG-Pipeline/ 
+• Lab-05-AI-Agents/
+
+அனுமதிக்கப்பட்ட நிலை:
+Partnered Work என்பது ஒரு செயல்பாட்டிற்கு சேர்க்கப்பட வேண்டும் என்பது அனுமதிக்கப்பட்ட நிலையில் இருக்கும். அதாவது, செயல்பாட்டிற்கு சேர்க்கப்பட வேண்டிய பகுதிகள் அனைத்தும் சேர்க்கப்பட வேண்டும்.",
